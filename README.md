@@ -1,13 +1,29 @@
 # Residência Dados com IA
 
-Repositório de rascunho da **Residência TIC em Trilhas – Área de Dados com
-IA**, realizada pela PUC-Rio em parceria com o **Instituto ECOA**. Os
-primeiros experimentos em Colab do desafio DataConnect foram criados aqui
-(por isso o histórico do `main` mostra notebooks criados e depois
-removidos) antes de o projeto ser organizado em um repositório próprio.
+![Licença](https://img.shields.io/github/license/Carolaynebarret/Resid-ncia-Dados-com-IA)
+![Último commit](https://img.shields.io/github/last-commit/Carolaynebarret/Resid-ncia-Dados-com-IA)
 
-O entregável final, completo e documentado, está em
-[**DataConnect**](https://github.com/Carolaynebarret/DataConnect).
+Projetos desenvolvidos durante a **Residência TIC em Trilhas – Área de Dados
+com IA**, realizada pela PUC-Rio em parceria com o **Instituto ECOA**
+(conclusão prevista para 10/2026).
+
+## Projetos
+
+### [`DataConnect/`](DataConnect)
+
+Limpeza, validação e análise de uma base fictícia de projetos, horas,
+clientes e satisfação de uma consultoria de dados — pipeline reprodutível em
+pandas com diagnóstico automatizado, parsers de data/número em múltiplos
+formatos, testes estatísticos e validação cruzada em SQL. Repositório
+individual, com histórico próprio: [`Carolaynebarret/DataConnect`](https://github.com/Carolaynebarret/DataConnect).
+
+### `<próximo projeto>/`
+
+Em andamento — pasta será adicionada quando o projeto estiver definido.
+
+## Tecnologias usadas
+
+Python, pandas, NumPy, Matplotlib, SciPy/statsmodels, Jupyter/Colab, SQLite.
 
 ## Licença
 
