@@ -1,7 +1,7 @@
 # Residência Dados com IA
 
-![Licença](https://img.shields.io/github/license/Carolaynebarret/Resid-ncia-Dados-com-IA)
-![Último commit](https://img.shields.io/github/last-commit/Carolaynebarret/Resid-ncia-Dados-com-IA)
+![Licença](https://img.shields.io/github/license/Carolaynebarret/residencia-dados-com-ia)
+![Último commit](https://img.shields.io/github/last-commit/Carolaynebarret/residencia-dados-com-ia)
 
 Projetos desenvolvidos durante a **Residência TIC em Trilhas – Área de Dados
 com IA**, realizada pela PUC-Rio em parceria com o **Instituto ECOA**
